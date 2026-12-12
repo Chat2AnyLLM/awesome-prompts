@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
-  "generated_at": "2026-12-11T21:41:16Z",
+  "generated_at": "2026-12-12T11:40:42Z",
   "prompts": {
-    "count": 3789,
+    "count": 3254,
     "file": "prompts.json"
   },
   "sources": {
