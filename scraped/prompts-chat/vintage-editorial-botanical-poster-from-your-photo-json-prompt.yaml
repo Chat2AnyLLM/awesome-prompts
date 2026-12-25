@@ -1,0 +1,69 @@
+slug: vintage-editorial-botanical-poster-from-your-photo-json-prompt
+title: Vintage Editorial Botanical Poster From Your Photo (JSON Prompt)
+description: Imported from Prompts Chat
+prompt: "{\n  \"task\": \"Transform the uploaded image into a vintage editorial botanical\
+  \ poster while preserving the identity of the original subject.\",\n  \"reference_image\"\
+  : \"Use the uploaded image as the primary source. Preserve the original subject,\
+  \ object, flower, fruit, plant, or scene, but completely redesign the presentation\
+  \ into the poster style described below.\",\n  \"style\": {\n    \"aesthetic\":\
+  \ \"retro botanical editorial magazine poster, vintage print design, 1970s-inspired\
+  \ art direction\",\n    \"texture\": \"warm cream paper texture, visible fine grain,\
+  \ halftone dots, subtle ink imperfections, analog print noise\",\n    \"photography\"\
+  : \"highly realistic photographic subject, natural textures, detailed surface imperfections,\
+  \ authentic lighting, no artificial CGI appearance\",\n    \"color_palette\": [\n\
+  \      \"warm ivory\",\n      \"deep plum or burgundy\",\n      \"muted blue\",\n\
+  \      \"natural greens\",\n      \"colors harmonizing with the original subject\"\
+  \n    ]\n  },\n  \"composition\": {\n    \"aspect_ratio\": \"3:4\",\n    \"layout\"\
+  : \"vertical editorial poster\",\n    \"background\": \"warm cream textured paper\
+  \ occupying the upper portion, transitioning into a softly textured contrasting\
+  \ color background behind the main subject\",\n    \"main_subject\": \"large, highly\
+  \ realistic version of the uploaded subject placed prominently in the lower two-thirds\
+  \ of the poster\",\n    \"typography_placement\": {\n      \"headline\": \"Place\
+  \ an enormous uppercase serif word behind the main subject across the middle-upper\
+  \ area. The typography should be extremely large, tightly spaced, elegant, high\
+  \ contrast, and partially obscured by the subject.\",\n      \"headline_color\"\
+  : \"deep purple, burgundy, or a contrasting color selected to complement the subject\"\
+  ,\n      \"small_text_top_left\": \"A short poetic phrase related to the subject\"\
+  ,\n      \"small_text_upper_right\": \"Another short poetic phrase related to the\
+  \ subject\",\n      \"original_inset\": \"Add a small rectangular inset image in\
+  \ the top-right corner showing the original subject in a simple photographic composition.\
+  \ Frame it with a thin border matching the headline color.\",\n      \"inset_label\"\
+  : \"ORIGINAL\"\n    },\n    \"depth\": \"The main subject must overlap the oversized\
+  \ typography, creating layered editorial composition and realistic depth.\"\n  },\n\
+  \  \"typography\": {\n    \"headline_font\": \"high-contrast vintage Didone serif\
+  \ similar to Bodoni or editorial fashion magazine typography\",\n    \"headline_style\"\
+  : \"oversized uppercase, elegant, bold, slightly distressed halftone printing\"\
+  ,\n    \"small_text_font\": \"typewriter-style serif or vintage monospaced serif\"\
+  ,\n    \"small_text_style\": \"lowercase, restrained, short poetic phrases, widely\
+  \ spaced placement\",\n    \"text_color\": \"deep saturated complementary color\"\
+  ,\n    \"text_accuracy\": \"Ensure text is clean, legible, correctly spelled, and\
+  \ visually integrated into the design.\"\n  },\n  \"lighting\": {\n    \"style\"\
+  : \"natural direct sunlight with subtle directional shadows\",\n    \"highlights\"\
+  : \"realistic highlights on the subject, emphasizing natural texture\",\n    \"\
+  mood\": \"warm, nostalgic, artistic, quiet, tactile\"\n  },\n  \"image_quality\"\
+  : {\n    \"photorealism\": \"high\",\n    \"detail\": \"extremely detailed subject\
+  \ textures\",\n    \"grain\": \"fine analog film grain and visible vintage print\
+  \ halftone\",\n    \"sharpness\": \"subject sharp, background subtly textured\"\
+  ,\n    \"avoid\": \"plastic textures, excessive HDR, glossy CGI, cartoon appearance,\
+  \ artificial smoothness\"\n  },\n  \"creative_direction\": {\n    \"adapt_automatically\"\
+  : \"Automatically identify the uploaded subject and generate a suitable oversized\
+  \ headline, poetic microcopy, complementary background color, and poster color palette.\"\
+  ,\n    \"headline\": \"Use a single short word associated with the subject, such\
+  \ as the subject's name or a poetic descriptive word.\",\n    \"microcopy\": \"\
+  Generate two short poetic phrases that feel like vintage editorial copy. Keep them\
+  \ subtle and understated.\",\n    \"preserve_subject\": \"Do not change the subject's\
+  \ identity, shape, defining characteristics, or recognizable details.\",\n    \"\
+  design_balance\": \"Maintain generous negative space in the upper cream section\
+  \ while allowing the subject and oversized typography to dominate.\"\n  },\n  \"\
+  negative_prompt\": [\n    \"modern minimalist design\",\n    \"flat vector illustration\"\
+  ,\n    \"cartoon\",\n    \"3D render\",\n    \"plastic textures\",\n    \"overly\
+  \ clean digital graphics\",\n    \"generic stock photography\",\n    \"incorrect\
+  \ subject anatomy\",\n    \"distorted objects\",\n    \"unnecessary extra objects\"\
+  ,\n    \"cluttered layout\",\n    \"tiny headline\",\n    \"illegible typography\"\
+  ,\n    \"misspelled words\",\n    \"watermarks\",\n    \"logos\",\n    \"low resolution\"\
+  ,\n    \"over-sharpening\",\n    \"excessive saturation\"\n  ]\n}"
+tags:
+- imported
+category: analysis
+author: Prompts Chat
+source: Prompts Chat
