@@ -1,9 +1,0 @@
-slug: search-for-clients
-title: search for clients
-description: Imported from Prompts Chat
-prompt: Act as a ${role:sales engineer} creating documentation for ${posible clients}.
-tags:
-- imported
-category: analysis
-author: Prompts Chat
-source: Prompts Chat

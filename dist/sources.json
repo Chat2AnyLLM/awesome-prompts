@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generated_at": "2026-12-25T09:49:23Z",
+  "generated_at": "2026-12-25T17:01:19Z",
   "count": 4,
   "sources": [
     {
@@ -17,7 +17,7 @@
       "format": "csv",
       "file_path": "prompts.csv",
       "description": "Large community-curated collection of ChatGPT prompts (prompts.chat)",
-      "count": 3259
+      "count": 0
     },
     {
       "name": "Leaked System Prompts",
